@@ -1,0 +1,68 @@
+{
+  "name": "@garrettcochran/coros-garmin-bidirectional-sync",
+  "version": "0.1.0",
+  "description": "Open-source bi-directional sync between Coros and Garmin Connect activities",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "coros-garmin-sync": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "start": "bun run dist/index.js",
+    "dev": "bun run src/index.ts",
+    "test": "bun test",
+    "sync": "bun run src/sync.ts",
+    "lint": "eslint src/**/*.ts",
+    "typecheck": "tsc --noEmit",
+    "cli": "bun run src/cli.ts",
+    "prepare": "bun run build"
+  },
+  "keywords": [
+    "coros",
+    "garmin",
+    "garmin-connect", 
+    "fitness",
+    "sync",
+    "activities",
+    "bidirectional",
+    "open-source",
+    "wearables",
+    "running",
+    "cycling"
+  ],
+  "author": "Garrett Cochran",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/garrettcochran/coros-garmin-bidirectional-sync.git"
+  },
+  "bugs": {
+    "url": "https://github.com/garrettcochran/coros-garmin-bidirectional-sync/issues"
+  },
+  "homepage": "https://github.com/garrettcochran/coros-garmin-bidirectional-sync#readme",
+  "dependencies": {
+    "@gooin/garmin-connect": "^1.6.12",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "date-fns": "^3.0.0",
+    "winston": "^3.13.0",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "bun": ">=1.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
